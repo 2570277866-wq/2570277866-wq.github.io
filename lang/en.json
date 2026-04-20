@@ -9,9 +9,9 @@
     "documents": "Docs"
   },
   "intro": {
-    "avatarAlt": "Lain-Ego's avatar",
-    "title": "Hello, I'm Lain",
-    "desc": "Robot development enthusiast, Junior Year Student.<br>Interning at a Humanoid Robot Company.<br>Focus on MCU & Linux development, Motion Control, RL, and Perception.<br>Email: lain-ego@qq.com"
+    "avatarAlt": "流浪在斯瓦尔巴's avatar",
+    "title": "Hello, I'm 流浪在斯瓦尔巴",
+    "desc": "Freshman at South China University of Technology.<br>Full-stack developer, passionate about LLM and Embodied AI.<br>Email: 2137945655@qq.com"
   },
   "projects": {
     "title": "My Projects",
@@ -217,6 +217,6 @@
     "zhihu": "Zhihu"
   },
   "footer": {
-    "copyright": "© 2023-2026 Lain-Ego | Personal Homepage"
+    "copyright": "© 2023-2026 流浪在斯瓦尔巴 | Personal Homepage"
   }
 }

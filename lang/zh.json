@@ -9,9 +9,9 @@
     "documents": "文档"
   },
   "intro": {
-    "avatarAlt": "Lain-Ego的头像",
-    "title": "你好，我是Lain",
-    "desc": "机器人开发爱好者，大三在读，目前于人形机器人公司实习<br>擅长MCU与Linux应用层开发<br>持续钻研运动控制、强化学习及机器人感知技术<br>邮箱：lain-ego@qq.com"
+    "avatarAlt": "流浪在斯瓦尔巴的头像",
+    "title": "你好，我是流浪在斯瓦尔巴",
+    "desc": "华南理工大学大一在读，全栈开发者<br>热爱LLM、具身智能<br>邮箱：2137945655@qq.com"
   },
   "projects": {
     "title": "个人项目",
@@ -217,6 +217,6 @@
     "zhihu": "知乎"
   },
   "footer": {
-    "copyright": "© 2023-2026 Lain-Ego | 个人主页"
+    "copyright": "© 2023-2026 流浪在斯瓦尔巴 | 个人主页"
   }
 }
